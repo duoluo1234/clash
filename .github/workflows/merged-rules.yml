@@ -20,7 +20,29 @@ jobs:
         env:
           OUT_DIR: merged-rules
         run: python3 merged-rules/merge.py
+      - name: Check for product changes
+        id: check
+        run: |
+          if [ -z "$(git status --porcelain -- merged-rules)" ]; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            echo "no product changes, skipping download/compile/commit"
+          else
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+            git status --short -- merged-rules
+          fi
+      - name: Cache week key
+        id: week
+        if: steps.check.outputs.changed == 'true'
+        run: echo "week=$(date -u +%Y-%V)" >> "$GITHUB_OUTPUT"
+      - name: Cache mihomo and sing-box
+        id: bin-cache
+        if: steps.check.outputs.changed == 'true'
+        uses: actions/cache@v4
+        with:
+          path: /tmp/bin
+          key: merged-rules-bin-${{ runner.os }}-${{ steps.week.outputs.week }}
       - name: Download mihomo and sing-box
+        if: steps.check.outputs.changed == 'true' && steps.bin-cache.outputs.cache-hit != 'true'
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
@@ -35,6 +57,7 @@ jobs:
           /tmp/bin/mihomo -v | head -1
           /tmp/bin/sing-box version | head -1
       - name: Compile mrs and srs
+        if: steps.check.outputs.changed == 'true'
         run: |
           set -e
           cd merged-rules
@@ -46,6 +69,7 @@ jobs:
           done
           ls -l *.mrs *.srs
       - name: Commit if changed
+        if: steps.check.outputs.changed == 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
