@@ -1,0 +1,58 @@
+name: merged-rules
+on:
+  schedule:
+    - cron: "17 * * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: merged-rules
+  cancel-in-progress: false
+jobs:
+  merge:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Merge upstream lists
+        env:
+          OUT_DIR: merged-rules
+        run: python3 merged-rules/merge.py
+      - name: Download mihomo and sing-box
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -e
+          mkdir -p /tmp/bin
+          url=$(gh api repos/MetaCubeX/mihomo/releases/latest --jq '.assets[].browser_download_url' | grep -E 'mihomo-linux-amd64-v[0-9.]+\.gz$' | head -1)
+          echo "mihomo: $url"
+          curl -sL "$url" | gunzip > /tmp/bin/mihomo && chmod +x /tmp/bin/mihomo
+          url=$(gh api repos/SagerNet/sing-box/releases/latest --jq '.assets[].browser_download_url' | grep -E 'sing-box-[0-9.]+-linux-amd64\.tar\.gz$' | head -1)
+          echo "sing-box: $url"
+          curl -sL "$url" | tar xz -C /tmp/bin --strip-components=1
+          /tmp/bin/mihomo -v | head -1
+          /tmp/bin/sing-box version | head -1
+      - name: Compile mrs and srs
+        run: |
+          set -e
+          cd merged-rules
+          for p in custom-direct custom-proxy; do
+            /tmp/bin/mihomo convert-ruleset domain yaml $p.yaml $p.mrs
+            /tmp/bin/mihomo convert-ruleset ipcidr yaml $p-ip.yaml $p-ip.mrs
+            /tmp/bin/sing-box rule-set compile --output $p.srs $p.json
+            /tmp/bin/sing-box rule-set compile --output $p-ip.srs $p-ip.json
+          done
+          ls -l *.mrs *.srs
+      - name: Commit if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add merged-rules
+          if git diff --cached --quiet; then
+            echo "no changes"
+          else
+            git commit -m "chore(merged-rules): hourly upstream merge $(date -u +%Y-%m-%dT%H:%MZ)"
+            git push
+          fi
