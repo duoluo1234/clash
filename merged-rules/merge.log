@@ -1,7 +1,0 @@
-2026-12-15 06:06:29 conflict direct-vs-proxy (4, proxy wins): ['apm-log-upload-os.hoyoverse.com', 'sdk-log-upload-os.hoyoverse.com', 'zzz-log-upload-os.hoyoverse.com', 'minor-api-os.hoyoverse.com']
-2026-12-15 06:06:29 direct: 1541 hosts, 677 already covered upstream, 864 remain; dropped non-domain {'SRC-PORT': 1, 'DST-PORT': 1} steam {}
-2026-12-15 06:06:29 proxy: 20 entries; dropped non-domain {}
-2026-12-15 06:06:29 OK custom-direct.txt: 867 entries
-2026-12-15 06:06:29 OK custom-proxy.txt: 20 entries
-2026-12-15 06:06:29 custom-direct: full=94 suffix=770 keyword=3 ip=221
-2026-12-15 06:06:29 custom-proxy: full=3 suffix=17 keyword=0 ip=1
