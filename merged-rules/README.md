@@ -6,10 +6,11 @@
 
 - 上游：[Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules)
   的 `Custom_Direct.list`、`Custom_Proxy.list`、`Steam_CDN.list`（域名部分并入直连）。
-- 直连产物与 MetaCubeX/meta-rules-dat 中 WispBoo 已直连的名单
-  （cn、apple、bilibili、microsoft@cn、onedrive、category-games@cn、steam@cn、
-  category-game-platforms-download）做差集：已被上游 geosite 收录合并的条目自动退出，
-  只保留尚未被覆盖的精选例外。
+- 直连产物只与 MetaCubeX/meta-rules-dat 的 geosite `cn` 做差集：已被上游
+  geosite cn 收录合并的条目自动退出，其余精选例外全部保留。这样通用客户端
+  （mihomo / Clash Verge / FlClash / sing-box 等）只需常规的 GEOSITE,cn
+  直连规则即可开箱使用，不必再单独补 apple、onedrive 等直连规则；
+  与底座规则重复的条目无害。直连条目数因此比旧口径略增。
 - 同一域名同时出现在直连与代理名单时，代理优先。
 - GitHub Actions 每小时（UTC :17）拉上游 → 合并 → 编译 → 有变化才提交；
   拉取失败或产物异常时保留上一版。脚本：`merge.py`（纯标准库）。

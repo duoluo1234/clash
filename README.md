@@ -2,7 +2,7 @@
 
 自用分流规则集仓库。现行体系为 merged-rules 每小时自动合并产物，供 WispBoo 网关及 OpenClash / mihomo / sing-box 等客户端订阅。
 
-这套规则是干什么的：上游精选的「该直连却常被误判代理」和「该代理却常被误判直连」的例外名单，每小时自动跟上游同步、自动剔除已被 geosite 收录的条目。把它加在你现有规则的前面即可，不用改你原来的分流逻辑。
+这套规则是干什么的：上游精选的「该直连却常被误判代理」和「该代理却常被误判直连」的例外名单，每小时自动跟上游同步、自动剔除已被 geosite cn 收录的条目（差集只对 cn，其余精选例外全保留，通用客户端开箱即用、不挑底座）。把它加在你现有规则的前面即可，不用改你原来的分流逻辑。
 
 ## 先选你的软件，抄对应链接
 
@@ -128,6 +128,6 @@ RULE-SET,https://raw.githubusercontent.com/duoluo1234/clash/main/merged-rules/cu
 ## 上游致谢
 
 - [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules) — 精选直连/代理名单来源
-- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) — GEOSITE/GEOIP 覆盖差集基准
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) — geosite cn 差集基准
 
 内容全部来自上游公开名单，不含个人域名、节点或订阅信息。旧订阅转换模板已于 2026-12-15 清理删除，需要时从 git 历史找回。

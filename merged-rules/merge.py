@@ -2,10 +2,10 @@
 """Hourly merger: Aethersailor Custom_* lists -> WispBoo custom rulesets.
 Outputs custom-direct.txt / custom-proxy.txt (sing-geosite text format:
 domain:=suffix, full:=exact, keyword:). Direct product is diffed against
-MetaCubeX lists WispBoo already routes direct (cn, apple, bilibili,
-microsoft@cn, onedrive, category-games@cn, steam@cn,
-category-game-platforms-download), so entries merged upstream drop out
-automatically. On any fetch/parse failure the previous product is kept.
+MetaCubeX geosite cn only, so entries merged upstream into cn drop out
+automatically while every other client works out of the box without
+needing extra GEOSITE direct rules. On any fetch/parse failure the
+previous product is kept.
 """
 import json, os, sys, time, urllib.request
 
@@ -14,8 +14,7 @@ WWW = os.environ.get("OUT_DIR") or os.path.join(BASE, "www")
 LOG = os.path.join(BASE, "merge.log")
 AETH = "https://raw.githubusercontent.com/Aethersailor/Custom_OpenClash_Rules/main/rule/"
 META = "https://raw.githubusercontent.com/MetaCubeX/meta-rules-dat/meta/geo/geosite/"
-DIRECT_COVER = ["cn", "apple", "bilibili", "microsoft@cn", "onedrive",
-                "category-games@cn", "steam@cn", "category-game-platforms-download"]
+DIRECT_COVER = ["cn"]
 
 def log(msg):
     line = f"{time.strftime('%Y-%m-%d %H:%M:%S')} {msg}"
@@ -59,10 +58,12 @@ def covered(host, full, suffix):
     return any(".".join(parts[i:]) in suffix for i in range(len(parts) - 1))
 
 def dedupe(seq):
-    seen, out = set(), []
-    for x in seq:
-        if x not in seen: seen.add(x); out.append(x)
-    return out
+    """Sorted unique list: deterministic output regardless of upstream order."""
+    return sorted(set(seq))
+
+def yq(value):
+    """Single-quote a YAML scalar, escaping embedded single quotes."""
+    return "'" + value.replace("'", "''") + "'"
 
 def write_product(name, lines, min_count):
     path = os.path.join(WWW, name)
@@ -71,7 +72,7 @@ def write_product(name, lines, min_count):
         return False
     tmp = path + ".tmp"
     with open(tmp, "w") as f:
-        f.write(f"# generated {time.strftime('%Y-%m-%d %H:%M:%S')} by rules-merger, {len(lines)} entries\n")
+        f.write(f"# rules-merger, {len(lines)} entries\n")
         f.write("\n".join(lines) + "\n")
     os.replace(tmp, path)
     log(f"OK {name}: {len(lines)} entries")
@@ -90,11 +91,11 @@ def emit_formats(prefix, full, suffix, keyword, ips):
                  + [f"{'IP-CIDR6' if ':' in ip else 'IP-CIDR'},{ip},no-resolve" for ip in ips])
     write_text(f"{prefix}.list", "\n".join(classical) + "\n")
     write_text(f"{prefix}-classical.yaml",
-               "payload:\n" + "".join(f"  - {c}\n" for c in classical))
+               "payload:\n" + "".join(f"  - {yq(c)}\n" for c in classical))
     write_text(f"{prefix}.yaml", "payload:\n"
-               + "".join(f"  - {h}\n" for h in full)
-               + "".join(f"  - +.{h}\n" for h in suffix))
-    write_text(f"{prefix}-ip.yaml", "payload:\n" + "".join(f"  - {ip}\n" for ip in ips))
+               + "".join(f"  - {yq(h)}\n" for h in full)
+               + "".join(f"  - {yq('+.' + h)}\n" for h in suffix))
+    write_text(f"{prefix}-ip.yaml", "payload:\n" + "".join(f"  - {yq(ip)}\n" for ip in ips))
     rule = {}
     if full: rule["domain"] = full
     if suffix: rule["domain_suffix"] = suffix
@@ -117,12 +118,12 @@ def main():
     # Steam CDN domains join direct; its IP-CIDRs cannot go in a domain ruleset
     d_full += s_full; d_suf += s_suf; d_kw += s_kw; d_ip += s_ip
     # conflict: host in both direct and proxy -> proxy wins, drop from direct
-    conflicts = [h for h in d_full + d_suf if covered(h, set(p_full), set(p_suf))]
+    conflicts = {h for h in d_full + d_suf if covered(h, set(p_full), set(p_suf))}
     if conflicts:
-        log(f"conflict direct-vs-proxy ({len(conflicts)}, proxy wins): {conflicts[:10]}")
+        log(f"conflict direct-vs-proxy ({len(conflicts)}, proxy wins): {sorted(conflicts)[:10]}")
         d_full = [h for h in d_full if h not in conflicts]
         d_suf = [h for h in d_suf if h not in conflicts]
-    # diff direct against MetaCubeX lists WispBoo already routes direct
+    # diff direct against MetaCubeX geosite cn only (see DIRECT_COVER)
     cov_full, cov_suf = set(), set()
     try:
         for name in DIRECT_COVER:
@@ -136,6 +137,9 @@ def main():
     d_suf = [h for h in d_suf if not covered(h, cov_full, cov_suf)]
     log(f"direct: {before} hosts, {before - len(d_full) - len(d_suf)} already covered upstream, "
         f"{len(d_full) + len(d_suf)} remain; dropped non-domain {d_drop} steam {s_drop}")
+    # drop exact hosts already covered by a suffix entry in the same product
+    d_full = [h for h in d_full if not covered(h, set(), set(d_suf))]
+    p_full = [h for h in p_full if not covered(h, set(), set(p_suf))]
     direct_lines = dedupe([f"full:{h}" for h in d_full] + [f"domain:{h}" for h in d_suf]
                           + [f"keyword:{k}" for k in d_kw])
     proxy_lines = dedupe([f"full:{h}" for h in p_full] + [f"domain:{h}" for h in p_suf]
