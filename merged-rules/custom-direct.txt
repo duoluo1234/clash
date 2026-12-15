@@ -1,4 +1,4 @@
-# generated 2026-12-15 06:01:49 by rules-merger, 867 entries
+# generated 2026-12-15 06:06:29 by rules-merger, 867 entries
 full:controlplane.tailscale.com
 full:derp10b.tailscale.com
 full:derp10c.tailscale.com
