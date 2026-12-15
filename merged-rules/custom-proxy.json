@@ -1,0 +1,31 @@
+{
+ "version": 3,
+ "rules": [
+  {
+   "domain": [
+    "tailscale.com",
+    "www.tailscale.com",
+    "ts.net"
+   ],
+   "domain_suffix": [
+    "ip.sb",
+    "ipify.org",
+    "services.googleapis.cn",
+    "clientservices.googleapis.com",
+    "googleapis.cn",
+    "xn--ngstr-lra8j.com",
+    "mtalk.google.com",
+    "gstatic.com",
+    "stun.playstation.net",
+    "platformio.org",
+    "arduino.cc",
+    "dmhy.org",
+    "cloudsync-prod.s3.us-east-1.amazonaws.com",
+    "hoyolab.com",
+    "onedrive.live.com",
+    "7pzzv.us",
+    "hoyoverse.com"
+   ]
+  }
+ ]
+}

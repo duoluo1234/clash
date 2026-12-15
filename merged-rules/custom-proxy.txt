@@ -1,0 +1,21 @@
+# generated 2026-12-15 06:01:49 by rules-merger, 20 entries
+full:tailscale.com
+full:www.tailscale.com
+full:ts.net
+domain:ip.sb
+domain:ipify.org
+domain:services.googleapis.cn
+domain:clientservices.googleapis.com
+domain:googleapis.cn
+domain:xn--ngstr-lra8j.com
+domain:mtalk.google.com
+domain:gstatic.com
+domain:stun.playstation.net
+domain:platformio.org
+domain:arduino.cc
+domain:dmhy.org
+domain:cloudsync-prod.s3.us-east-1.amazonaws.com
+domain:hoyolab.com
+domain:onedrive.live.com
+domain:7pzzv.us
+domain:hoyoverse.com
