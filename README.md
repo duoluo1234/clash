@@ -1,6 +1,6 @@
 # clash
 
-自用分流规则与订阅模板仓库。现行主力是 WispBoo 网关，OpenClash 模板为冷备回滚路。
+自用分流规则集仓库。现行体系为 merged-rules 每小时自动合并产物，供 WispBoo 网关及 mihomo / sing-box 客户端订阅。
 
 ## merged-rules/（现行，每小时自动更新）
 
@@ -19,23 +19,11 @@
 
 另有 `-ip` 版（IP 段）与 `-classical.yaml` 版，见 merged-rules/README.md。内容全部来自上游公开名单，不含个人域名、节点或订阅信息。
 
-## 订阅转换模板（冷备）
+## 上游致谢
 
-基于 Aethersailor「重度分流版」二次定制，上游 63 条 ruleset 保留，新增 ⭐ 自定义组与自定义 ruleset（指向本仓库 `rule/Custom_User_Classical.yaml`，改名单即生效）：
+- [Aethersailor/Custom_OpenClash_Rules](https://github.com/Aethersailor/Custom_OpenClash_Rules) — 精选直连/代理名单来源
+- [MetaCubeX/meta-rules-dat](https://github.com/MetaCubeX/meta-rules-dat) — GEOSITE/GEOIP 覆盖差集基准
 
-- 故障转移版：https://raw.githubusercontent.com/duoluo1234/clash/main/Custom_Clash_Full_Fallback_Custom.ini
-- 手动选择版：https://raw.githubusercontent.com/duoluo1234/clash/main/Custom_Clash_Full_Custom.ini
+## 历史
 
-用法：订阅转换时把 config 参数换成上面的链接。自定义规则往 `rule/Custom_User_Classical.yaml` 的 payload 里加（每行一条、不写目标组），命中走 ⭐ 自定义 组。
-
-- `openclash_custom_rules.list` — OpenClash 自定义规则位同源副本，现为空（2026-11-12 撤掉 WebRTC/STUN/QUIC 拦截，旧内容在 git 历史 commit 21e97109）。
-
-## 历史模板
-
-2024–2026 年间的旧订阅模板（clash、smart、newsmart、fullclash2、mihomo 原生模板等）已于 2026-12-15 清理删除，需要时从 git 历史找回。
-
-## 历史要点
-
-- 2026-11-11：二改 ini 上线 .2 OpenClash（custom_template_url 指向故障转移版），验收 56 组/89 规则；同日删 8 个空国家组（订阅只有港/美/日/新/台有节点）。
-- 2026-11-12：删其他地区/家宽/低倍率三组，新增共享 🛟 全局兜底组；WebRTC 规则组几经增删后整体撤销，openclash_custom_rules.list 清空。
-- 2026-12-15：新增 merged-rules 每小时合并流水线，WispBoo 改挂 GitHub raw 订阅；仓库清理，旧模板与重复废稿删除（git 历史可找回）。
+旧订阅转换模板（ini 二改版及更早的 smart/newsmart 等）已于 2026-12-15 全部清理删除，仓库只保留 merged-rules 体系；需要旧模板时从 git 历史找回。
