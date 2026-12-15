@@ -1,6 +1,6 @@
 # clash
 
-jin 的分流规则与订阅模板仓库。现行主力是家里 WispBoo 网关，OpenClash 模板为冷备回滚路。
+自用分流规则与订阅模板仓库。现行主力是 WispBoo 网关，OpenClash 模板为冷备回滚路。
 
 ## merged-rules/（现行，每小时自动更新）
 
@@ -30,12 +30,12 @@ jin 的分流规则与订阅模板仓库。现行主力是家里 WispBoo 网关�
 
 - `openclash_custom_rules.list` — OpenClash 自定义规则位同源副本，现为空（2026-11-12 撤掉 WebRTC/STUN/QUIC 拦截，旧内容在 git 历史 commit 21e97109）。
 
-## archive/（历史模板）
+## 历史模板
 
-2024–2026 年间的旧订阅模板（clash、smart、newsmart、fullclash2、mihomo 原生模板等），无现行引用，留作回滚参考，见 [archive/README.md](archive/README.md)。
+2024–2026 年间的旧订阅模板（clash、smart、newsmart、fullclash2、mihomo 原生模板等）已于 2026-12-15 清理删除，需要时从 git 历史找回。
 
 ## 历史要点
 
 - 2026-11-11：二改 ini 上线 .2 OpenClash（custom_template_url 指向故障转移版），验收 56 组/89 规则；同日删 8 个空国家组（订阅只有港/美/日/新/台有节点）。
 - 2026-11-12：删其他地区/家宽/低倍率三组，新增共享 🛟 全局兜底组；WebRTC 规则组几经增删后整体撤销，openclash_custom_rules.list 清空。
-- 2026-12-15：新增 merged-rules 每小时合并流水线，WispBoo 改挂 GitHub raw 订阅；仓库清理，旧模板归档、重复废稿删除。
+- 2026-12-15：新增 merged-rules 每小时合并流水线，WispBoo 改挂 GitHub raw 订阅；仓库清理，旧模板与重复废稿删除（git 历史可找回）。
