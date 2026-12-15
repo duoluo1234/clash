@@ -1,4 +1,0 @@
-# 自定义域名规则: 一行一个, 例:
-# payload:
-#   - +.example.com
-payload: []
