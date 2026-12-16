@@ -1,4 +1,4 @@
-# rules-merger, 874 entries
+# rules-merger, 875 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -619,6 +619,7 @@ domain:tange365.com
 domain:taosirenli.top
 domain:taotoken.net
 domain:tclai.top
+domain:tdp.fan
 domain:tdrgame.top
 domain:teoyouth.com
 domain:tgpro.top
