@@ -1,4 +1,4 @@
-# rules-merger, 871 entries
+# rules-merger, 874 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -26,6 +26,7 @@ domain:264788.xyz
 domain:26531313.com
 domain:33442805.com
 domain:34619481.com
+domain:360caigoubang.com
 domain:360luxiang.com
 domain:365wp.top
 domain:3688baihuo.com
@@ -158,6 +159,7 @@ domain:cheshire.top
 domain:chii.in
 domain:chixiatech.com
 domain:chuangke.tv
+domain:chujingservice.com
 domain:chyqaq.online
 domain:cilikongjian.com
 domain:cilizhai.net
@@ -221,6 +223,7 @@ domain:epg.aptv.app
 domain:epg.v1.mk
 domain:eyosc.com
 domain:f691ax6.cc
+domain:faramita.cloud
 domain:fastify.cc
 domain:fb71ef91e1014.beer
 domain:feiniaobt.com
