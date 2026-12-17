@@ -1,4 +1,4 @@
-# rules-merger, 878 entries
+# rules-merger, 879 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -173,6 +173,7 @@ domain:cmbc.run
 domain:cmrh.com
 domain:cn-music.mefun.vip
 domain:codeloop.top
+domain:codetree.top
 domain:constantinefun.com
 domain:constasj.me
 domain:cqhy.fun
