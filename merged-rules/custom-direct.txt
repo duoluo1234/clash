@@ -1,4 +1,4 @@
-# rules-merger, 875 entries
+# rules-merger, 876 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -642,6 +642,7 @@ domain:tracker.ink
 domain:trjho.com
 domain:ttcl.top
 domain:tualatin.club
+domain:tuihaowu.com
 domain:tvlumi.com
 domain:tvustream.com
 domain:twtapp.com
