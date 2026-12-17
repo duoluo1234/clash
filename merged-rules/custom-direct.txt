@@ -1,4 +1,4 @@
-# rules-merger, 876 entries
+# rules-merger, 878 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -167,6 +167,7 @@ domain:cindy.app
 domain:ciyuancenter.cc
 domain:claisly.com
 domain:cloudseekr.com
+domain:cloudservice.games
 domain:cm.steampowered.com
 domain:cmbc.run
 domain:cmrh.com
@@ -406,6 +407,7 @@ domain:laupqc.com
 domain:ldboost.com
 domain:ldd678.com
 domain:letnovel3.com
+domain:leux.cc
 domain:leux.net
 domain:lezuan6.com
 domain:lfdapengu.com
