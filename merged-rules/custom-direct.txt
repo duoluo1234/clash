@@ -1,4 +1,4 @@
-# rules-merger, 879 entries
+# rules-merger, 882 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -165,6 +165,7 @@ domain:cilikongjian.com
 domain:cilizhai.net
 domain:cindy.app
 domain:ciyuancenter.cc
+domain:ckbf88.com
 domain:claisly.com
 domain:cloudseekr.com
 domain:cloudservice.games
@@ -504,6 +505,7 @@ domain:ourom.top
 domain:p01.epsonconnect.com
 domain:paijitang.com
 domain:pailedi.com
+domain:panel-tag.com
 domain:panso.vip
 domain:paojiaoyun.com
 domain:pdhnx.com
@@ -588,6 +590,7 @@ domain:sjshuku.com
 domain:sjyywy.com
 domain:skyts.net
 domain:smartbed.ink
+domain:smartpanle.com
 domain:smartryan.com
 domain:smw9t0a.cc
 domain:socbro.com
