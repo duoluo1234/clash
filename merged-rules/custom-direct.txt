@@ -1,4 +1,4 @@
-# rules-merger, 882 entries
+# rules-merger, 885 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -236,6 +236,7 @@ domain:fgaiservice.com
 domain:fhendj.com
 domain:fileh.xyz
 domain:filej.xyz
+domain:fileshider.com
 domain:fitkingshop.com
 domain:flingtrainer.com
 domain:fm-vip.com
@@ -522,6 +523,7 @@ domain:plusjp1.younoyes.com
 domain:plusus1.younoyes.com
 domain:plusus2.younoyes.com
 domain:plusus3.younoyes.com
+domain:polymas.com
 domain:pool.ntp.org
 domain:powershellgallery.com
 domain:proqianwen.com
@@ -560,6 +562,7 @@ domain:ruan789.com
 domain:saduck.top
 domain:safecaptcha.com
 domain:sanligu.top
+domain:santiyu.com
 domain:sapphiretech.com
 domain:sbtia.com
 domain:sct.ftqq.com
