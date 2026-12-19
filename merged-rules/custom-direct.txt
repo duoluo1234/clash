@@ -1,4 +1,4 @@
-# rules-merger, 886 entries
+# rules-merger, 887 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -511,6 +511,7 @@ domain:panel-tag.com
 domain:panso.vip
 domain:paojiaoyun.com
 domain:pdhnx.com
+domain:phd3wfh.com
 domain:pheicloud.com
 domain:piedaochuan.top
 domain:pinshuke1.com
