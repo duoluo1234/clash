@@ -1,4 +1,4 @@
-# rules-merger, 885 entries
+# rules-merger, 886 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -400,6 +400,7 @@ domain:kingfeer.com
 domain:kke.com.hk
 domain:kkmmy.com
 domain:kldai.vip
+domain:klw1.com
 domain:koebpmhcce.com
 domain:kukecun.com
 domain:kuktxu.com
