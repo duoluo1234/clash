@@ -1,4 +1,4 @@
-# rules-merger, 887 entries
+# rules-merger, 888 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -406,6 +406,7 @@ domain:kukecun.com
 domain:kuktxu.com
 domain:kuleu.com
 domain:kuntapp.com
+domain:lanjiemao.com
 domain:laogongju.com
 domain:laupqc.com
 domain:ldboost.com
