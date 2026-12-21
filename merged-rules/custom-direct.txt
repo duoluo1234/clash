@@ -1,4 +1,4 @@
-# rules-merger, 897 entries
+# rules-merger, 902 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -445,6 +445,7 @@ domain:luxiangwu.com
 domain:lw5.co
 domain:lx51ib3szv.cc
 domain:lybua.top
+domain:lyxx.store
 domain:lzgame.top
 domain:m-team.io
 domain:manbangcredit.com
@@ -544,6 +545,7 @@ domain:pupumall.cc
 domain:pziqna.net
 domain:qbmfxs.com
 domain:qdgsny.com
+domain:qianliu.com
 domain:qianyuanshutou.com
 domain:qiongshu.net
 domain:qiuquan.org
@@ -626,6 +628,7 @@ domain:sxdidc.com
 domain:sxjd.ink
 domain:sxjiabeide.com
 domain:sxjkj22.top
+domain:sxjx.fun
 domain:sy1.top
 domain:sysbbs.com
 domain:szfx.top
@@ -725,6 +728,7 @@ domain:xhey.top
 domain:xiamp.net
 domain:xiaodingfang.com
 domain:xiaokuai.com
+domain:xiaokuaicdn.com
 domain:xiaoyao.co
 domain:xincili01ng.top
 domain:xingpaste.com
@@ -735,6 +739,7 @@ domain:xinyonghome.com
 domain:xixih.cc
 domain:xkdaili.com
 domain:xkkapk.com
+domain:xmcys.top
 domain:xmearth.online
 domain:xmsnh.com
 domain:xn--4kq62z5rby2qupq9ub.top
