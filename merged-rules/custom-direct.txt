@@ -1,4 +1,4 @@
-# rules-merger, 893 entries
+# rules-merger, 894 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -116,6 +116,7 @@ domain:axuex.top
 domain:azpromotion.com
 domain:azurpromilia.com
 domain:b675211.com
+domain:baidux.shop
 domain:bambulab.com
 domain:baoku.one
 domain:belongme.top
