@@ -1,4 +1,4 @@
-# rules-merger, 894 entries
+# rules-merger, 897 entries
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -106,6 +106,7 @@ domain:arctime.pro
 domain:arena-cn.com
 domain:argotunnel.com
 domain:argslink.com
+domain:arkdream.top
 domain:aroychmdcl.cc
 domain:asgardion.space
 domain:astrobox.online
@@ -241,6 +242,7 @@ domain:filej.xyz
 domain:fileshider.com
 domain:fitkingshop.com
 domain:flingtrainer.com
+domain:flova.tv
 domain:fm-vip.com
 domain:fosunxcz.com
 domain:freetv.top
@@ -370,6 +372,7 @@ domain:ipjrh.com
 domain:irealer.com
 domain:isbestgame.com
 domain:iya365.com
+domain:izatcloud.net
 domain:jahwaec.com
 domain:jbsy20riz9.com
 domain:jiangyuxj.com
