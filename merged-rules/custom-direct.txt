@@ -1,4 +1,4 @@
-# rules-merger, 906 entries
+# rules-merger, 909 entries
 domain:029xxj.com
 domain:03917003.com
 domain:04805545.com
@@ -212,6 +212,7 @@ domain:docker.kejilion.pro
 domain:docker.unsee.tech
 domain:dockerpull.org
 domain:dockerpull.pw
+domain:drefine.com
 domain:dropiy.com
 domain:dtproj.top
 domain:dushe1.app
@@ -238,6 +239,7 @@ domain:fb71ef91e1014.beer
 domain:feilingheit.com
 domain:feiniaobt.com
 domain:feiyujiaju.com
+domain:fengmian001.com
 domain:fexsqz.com
 domain:fgaiservice.com
 domain:fhendj.com
@@ -558,6 +560,7 @@ domain:qmeng.top
 domain:qpe27.top
 domain:qqzeng.com
 domain:qswpt.com
+domain:qushuiyin.ink
 domain:quwan.co
 domain:qzy.xyz
 domain:r11cc.com
