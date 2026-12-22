@@ -1,4 +1,5 @@
-# rules-merger, 902 entries
+# rules-merger, 906 entries
+domain:029xxj.com
 domain:03917003.com
 domain:04805545.com
 domain:0734cn.top
@@ -117,6 +118,7 @@ domain:axuex.top
 domain:azpromotion.com
 domain:azurpromilia.com
 domain:b675211.com
+domain:b7du3wmxlz.com
 domain:baidux.shop
 domain:bambulab.com
 domain:baoku.one
@@ -138,6 +140,7 @@ domain:bvmlt.top
 domain:bxjddjt.com
 domain:byyang.top
 domain:byyoung.top
+domain:caetar.com
 domain:cbge.top
 domain:cbn.id
 domain:cc-gateway.com
@@ -232,6 +235,7 @@ domain:f691ax6.cc
 domain:faramita.cloud
 domain:fastify.cc
 domain:fb71ef91e1014.beer
+domain:feilingheit.com
 domain:feiniaobt.com
 domain:feiyujiaju.com
 domain:fexsqz.com
