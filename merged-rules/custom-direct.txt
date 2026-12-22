@@ -1,4 +1,4 @@
-# rules-merger, 909 entries
+# rules-merger, 911 entries
 domain:029xxj.com
 domain:03917003.com
 domain:04805545.com
@@ -185,6 +185,7 @@ domain:constantinefun.com
 domain:constasj.me
 domain:cqhy.fun
 domain:cqjypg.com
+domain:cqshean.com
 domain:csasnet.net
 domain:csrqoa.com
 domain:ctzpj.com
@@ -309,6 +310,7 @@ domain:gxau.net
 domain:gxnnjidingkeji.top
 domain:gxnnxsqy.top
 domain:gxqmeiwujun.com
+domain:gyycgkb.com
 domain:h5bqb.top
 domain:h6009.top
 domain:hanbodianzi.com
