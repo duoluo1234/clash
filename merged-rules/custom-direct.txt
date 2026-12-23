@@ -1,4 +1,4 @@
-# rules-merger, 913 entries
+# rules-merger, 914 entries
 domain:029xxj.com
 domain:03917003.com
 domain:04805545.com
@@ -478,6 +478,7 @@ domain:mobai.sbs
 domain:mobbananagame.com
 domain:mochadj.com
 domain:moctory.com
+domain:modaobj.com
 domain:mojuedu.com
 domain:monkeyray.net
 domain:montain.top
