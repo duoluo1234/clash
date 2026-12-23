@@ -1,4 +1,4 @@
-# rules-merger, 911 entries
+# rules-merger, 913 entries
 domain:029xxj.com
 domain:03917003.com
 domain:04805545.com
@@ -462,6 +462,7 @@ domain:maticooads.com
 domain:mayihttp.com
 domain:mb518.com
 domain:mbm06.com
+domain:meiawards.com
 domain:meimuyingxiao.com
 domain:meiyitou.top
 domain:metrix.bar
@@ -584,6 +585,7 @@ domain:saduck.top
 domain:safecaptcha.com
 domain:sanligu.top
 domain:santiyu.com
+domain:sanyjp.com
 domain:sapphiretech.com
 domain:sbtia.com
 domain:sct.ftqq.com
