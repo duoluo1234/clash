@@ -1,4 +1,4 @@
-# rules-merger, 914 entries
+# rules-merger, 915 entries
 domain:029xxj.com
 domain:03917003.com
 domain:04805545.com
@@ -159,6 +159,7 @@ domain:chaodingjizhi.com
 domain:chaodingroi.com
 domain:chaoway.net
 domain:chatlabs.net
+domain:chem-99.com
 domain:chengguo4.com
 domain:chengguodj.com
 domain:cheshire.top
