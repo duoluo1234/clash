@@ -1,4 +1,4 @@
-# rules-merger, 915 entries
+# rules-merger, 919 entries
 domain:029xxj.com
 domain:03917003.com
 domain:04805545.com
@@ -88,6 +88,7 @@ domain:agi2rjr.cc
 domain:ahao.sale
 domain:aibox.eu.org
 domain:aidien.fun
+domain:aimes-soft.com
 domain:aitongqian.com
 domain:aixiashu.la
 domain:akamaihd.net
@@ -321,6 +322,7 @@ domain:hanzhe.site
 domain:haoappa.com
 domain:haruhana.icu
 domain:hbymfswz.com
+domain:hddtool.com
 domain:heifeichixu.com
 domain:heiliao.com
 domain:hellotalk.com
@@ -459,6 +461,7 @@ domain:lzgame.top
 domain:m-team.io
 domain:manbangcredit.com
 domain:manfuz.co
+domain:maoyumeng.club
 domain:maticooads.com
 domain:mayihttp.com
 domain:mb518.com
@@ -475,6 +478,7 @@ domain:mikus.ink
 domain:mimipow.com
 domain:minekuai.com
 domain:misoso.cc
+domain:mmlinux.com
 domain:mobai.sbs
 domain:mobbananagame.com
 domain:mochadj.com
