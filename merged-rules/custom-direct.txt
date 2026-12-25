@@ -1,4 +1,4 @@
-# rules-merger, 498 entries
+# rules-merger, 502 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -111,6 +111,7 @@ domain:dockerpull.pw
 domain:drefine.com
 domain:dropiy.com
 domain:dtproj.top
+domain:duoduoke.net
 domain:dushe1.app
 domain:dytt8.com
 domain:easytier.top
@@ -203,6 +204,7 @@ domain:idsduf.com
 domain:ikuns.top
 domain:inetlab.top
 domain:inmobicdn.net
+domain:inout.top
 domain:ioapk.com
 domain:iosgujian.com
 domain:ipjrh.com
@@ -232,6 +234,7 @@ domain:liveperson.net
 domain:ljj233.top
 domain:lsposed.zip
 domain:lujiangct.top
+domain:lvbhu.top
 domain:lybua.top
 domain:lyxx.store
 domain:lzgame.top
@@ -387,6 +390,7 @@ domain:yeguodj.com
 domain:ygdj17.com
 domain:yh29798.com
 domain:yhxjkj.top
+domain:yingmuwl.com
 domain:yongyu.xyz
 domain:yukaidi.top
 domain:yx007.com
