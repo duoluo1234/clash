@@ -1,4 +1,4 @@
-# rules-merger, 496 entries
+# rules-merger, 498 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -224,6 +224,7 @@ domain:lanjiemao.com
 domain:laogongju.com
 domain:ldd678.com
 domain:leux.cc
+domain:leux.net
 domain:lezuan6.com
 domain:linux.sb
 domain:litepan.top
@@ -337,6 +338,7 @@ domain:tadelove.com
 domain:taosirenli.top
 domain:tdp.fan
 domain:tdrgame.top
+domain:terrabbs.ink
 domain:theluyuan.com
 domain:topkee.top
 domain:tozi-cn.top
