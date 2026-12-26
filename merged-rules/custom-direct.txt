@@ -1,4 +1,4 @@
-# rules-merger, 502 entries
+# rules-merger, 503 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -324,6 +324,7 @@ domain:skyts.net
 domain:smartpanle.com
 domain:smartryan.com
 domain:sollin.top
+domain:songxichen.com
 domain:sptv.ii00.cc
 domain:startssl.com
 domain:steamcdn-a.akamaihd.net
