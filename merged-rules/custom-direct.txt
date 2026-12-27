@@ -1,4 +1,4 @@
-# rules-merger, 517 entries
+# rules-merger, 519 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -17,6 +17,7 @@ domain:3ced.top
 domain:4942.cc
 domain:4ae8xsq18s.com
 domain:4kgj.com
+domain:51151.casacam.net
 domain:52ywp.com
 domain:657192.com
 domain:6v520.net
@@ -40,6 +41,7 @@ domain:agentkey.app
 domain:aibox.eu.org
 domain:aidien.fun
 domain:aimes-soft.com
+domain:aizuoye100.com
 domain:akamaihd.net
 domain:akamaized.net
 domain:allsaints.top
