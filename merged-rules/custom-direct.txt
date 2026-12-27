@@ -1,4 +1,4 @@
-# rules-merger, 519 entries
+# rules-merger, 522 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -232,6 +232,7 @@ domain:kuktxu.com
 domain:kwai.net
 domain:lanjiemao.com
 domain:laogongju.com
+domain:lckmzx.com
 domain:ldd678.com
 domain:leux.cc
 domain:leux.net
@@ -339,6 +340,7 @@ domain:smartryan.com
 domain:sollin.top
 domain:songxichen.com
 domain:sptv.ii00.cc
+domain:sqwannet.com
 domain:startssl.com
 domain:steamcdn-a.akamaihd.net
 domain:steamserver.net
@@ -357,6 +359,7 @@ domain:tdp.fan
 domain:tdrgame.top
 domain:terrabbs.ink
 domain:theluyuan.com
+domain:timebook.cc
 domain:tongpubg.cloud
 domain:topkee.top
 domain:tozi-cn.top
