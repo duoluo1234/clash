@@ -1,4 +1,4 @@
-# rules-merger, 522 entries
+# rules-merger, 525 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -313,6 +313,7 @@ domain:ptlgs.org
 domain:ptxzn.com
 domain:qdgsny.com
 domain:qianliu.com
+domain:qibook.com
 domain:qiuquan.org
 domain:qmeng.top
 domain:qpe27.top
@@ -333,6 +334,7 @@ domain:sgtv.ii00.cc
 domain:shandian.blog
 domain:shsw.top
 domain:shuqiandiqiu.com
+domain:sinocld.com
 domain:sixloy428.top
 domain:skyts.net
 domain:smartpanle.com
@@ -390,6 +392,7 @@ domain:wshifen.com
 domain:wt2zxk.com
 domain:wty-yy.top
 domain:wwwh.eu.org
+domain:wx-gascloud.com
 domain:xfltd.org
 domain:xhey.top
 domain:xiaokuaicdn.com
