@@ -1,0 +1,3 @@
+# 中国大陆运营商 VoWiFi (建议直连)
+payload:
+  - 'DOMAIN-SUFFIX,mcc460.pub.3gppnetwork.org'

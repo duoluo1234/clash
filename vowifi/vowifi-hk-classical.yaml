@@ -1,0 +1,3 @@
+# 香港运营商 VoWiFi (ClubSIM / CSL / CMHK / 3HK / SmarTone)
+payload:
+  - 'DOMAIN-SUFFIX,mcc454.pub.3gppnetwork.org'

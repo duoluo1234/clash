@@ -1,0 +1,3 @@
+# 美国运营商 VoWiFi (T-Mobile / Ultra / AT&T / Verizon)
+domain:mcc310.pub.3gppnetwork.org
+domain:mcc311.pub.3gppnetwork.org

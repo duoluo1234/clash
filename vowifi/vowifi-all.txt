@@ -1,0 +1,2 @@
+# 全球运营商 VoWiFi 通用兜底 (3GPP ePDG 标准后缀)
+domain:pub.3gppnetwork.org

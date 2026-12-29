@@ -1,0 +1,3 @@
+# 英国运营商 VoWiFi (Vodafone / VOXI / O2 / Giffgaff / EE / Three)
+domain:mcc234.pub.3gppnetwork.org
+domain:mnc015.mcc234.3gppnetwork.org

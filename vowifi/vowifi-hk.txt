@@ -1,0 +1,2 @@
+# 香港运营商 VoWiFi (ClubSIM / CSL / CMHK / 3HK / SmarTone)
+domain:mcc454.pub.3gppnetwork.org

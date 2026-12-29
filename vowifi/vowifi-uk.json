@@ -1,0 +1,14 @@
+{
+  "version": 3,
+  "rules": [
+    {
+      "domain_suffix": [
+        "mcc234.pub.3gppnetwork.org",
+        "mnc015.mcc234.3gppnetwork.org"
+      ],
+      "ip_cidr": [
+        "88.82.11.0/24"
+      ]
+    }
+  ]
+}
