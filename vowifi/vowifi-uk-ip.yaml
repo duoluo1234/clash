@@ -1,0 +1,4 @@
+# 英国运营商 VoWiFi ePDG IP 段 (Vodafone UK / VOXI)
+payload:
+  - '88.82.11.0/24'
+  - '148.252.188.0/24'
