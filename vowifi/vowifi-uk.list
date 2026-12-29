@@ -2,3 +2,4 @@
 DOMAIN-SUFFIX,mcc234.pub.3gppnetwork.org
 DOMAIN-SUFFIX,mnc015.mcc234.3gppnetwork.org
 IP-CIDR,88.82.11.0/24,no-resolve
+IP-CIDR,148.252.188.0/24,no-resolve
