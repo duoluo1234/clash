@@ -1,4 +1,4 @@
-# rules-merger, 528 entries
+# rules-merger, 530 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -249,6 +249,7 @@ domain:lsposed.zip
 domain:lujiangct.top
 domain:lvbhu.top
 domain:lybua.top
+domain:lynywlkj.com
 domain:lyxx.store
 domain:lzgame.top
 domain:m-team.cc
@@ -324,6 +325,7 @@ domain:qushuiyin.ink
 domain:rayws.top
 domain:registry.dockermirror.com
 domain:rewards.bing.com
+domain:rongtai8.com
 domain:rsfcxq.com
 domain:rsmods.me
 domain:sanligu.top
