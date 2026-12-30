@@ -1,4 +1,4 @@
-# rules-merger, 536 entries
+# rules-merger, 539 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -97,6 +97,7 @@ domain:ckbf88.com
 domain:cloudservice.games
 domain:cm.steampowered.com
 domain:cmbc.run
+domain:cmsrict.com
 domain:cn-music.mefun.vip
 domain:codetree.top
 domain:constasj.me
@@ -232,6 +233,8 @@ domain:kaspersky.com
 domain:kasperskydaily.com
 domain:kcbd.top
 domain:kgithub.com
+domain:kingfinecn.com
+domain:kingmocn.com
 domain:kke.com.hk
 domain:kldai.vip
 domain:klw1.com
