@@ -1,4 +1,4 @@
-# rules-merger, 531 entries
+# rules-merger, 536 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -9,6 +9,7 @@ domain:112114.eu.org
 domain:112114.xyz
 domain:123jx.vip
 domain:1996999.xyz
+domain:1lg35zb.cc
 domain:225284.xyz
 domain:23hh.la
 domain:360caigoubang.com
@@ -109,6 +110,7 @@ domain:day.app
 domain:dd3862.com
 domain:ddsrem.com
 domain:dell.com
+domain:dgkux3v.cc
 domain:dhub.kubesre.xyz
 domain:dnshe.com
 domain:docker.1panel.live
@@ -131,6 +133,7 @@ domain:epg.aptv.app
 domain:epg.v1.mk
 domain:eprintsw.com
 domain:f691ax6.cc
+domain:fanconn.com
 domain:faramita.cloud
 domain:fastify.cc
 domain:fb71ef91e1014.beer
@@ -207,6 +210,7 @@ domain:hub.xdark.top
 domain:hueihuei.top
 domain:hutaoyun.top
 domain:huya999.com
+domain:hz-lawyer.com
 domain:hzhuanen.top
 domain:hzyi.eu.org
 domain:iceawa.com
@@ -322,6 +326,7 @@ domain:qiuquan.org
 domain:qmeng.top
 domain:qpe27.top
 domain:quanpt.com
+domain:quarkpicture.com
 domain:qushuiyin.ink
 domain:rayws.top
 domain:registry.dockermirror.com
