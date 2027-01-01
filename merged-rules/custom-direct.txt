@@ -1,4 +1,4 @@
-# rules-merger, 546 entries
+# rules-merger, 548 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -245,6 +245,7 @@ domain:klw1.com
 domain:kuktxu.com
 domain:kwai.net
 domain:lanjiemao.com
+domain:lanzb.com
 domain:laogongju.com
 domain:lckmzx.com
 domain:ldd678.com
@@ -445,6 +446,7 @@ domain:zmaticoo.com
 domain:znigddzwz.cc
 domain:zqin758.xyz
 domain:zsdc.eu.org
+domain:ztmy.top
 domain:zudanje.com
 domain:zzqrgs3148.vip
 domain:zzz-hp.top
