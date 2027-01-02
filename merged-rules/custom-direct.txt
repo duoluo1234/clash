@@ -1,4 +1,4 @@
-# rules-merger, 553 entries
+# rules-merger, 556 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -95,6 +95,7 @@ domain:chengguo4.com
 domain:chengguodj.com
 domain:cheshire.top
 domain:chii.in
+domain:chiptier.com
 domain:chujingservice.com
 domain:chyqaq.online
 domain:ciweiyunyin.com
@@ -248,6 +249,7 @@ domain:kke.com.hk
 domain:kldai.vip
 domain:klw1.com
 domain:kuktxu.com
+domain:kuroneko.host
 domain:kwai.net
 domain:lanjiemao.com
 domain:lanzb.com
@@ -442,6 +444,7 @@ domain:yihetang.com
 domain:yingmuwl.com
 domain:yongyu.xyz
 domain:yoyoadx.com
+domain:yqswsjkwyh.com
 domain:yukaidi.top
 domain:yx007.com
 domain:zendao8.top
