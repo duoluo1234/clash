@@ -1,4 +1,4 @@
-# rules-merger, 548 entries
+# rules-merger, 550 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -64,6 +64,7 @@ domain:b7du3wmxlz.com
 domain:baidux.shop
 domain:bambulab.com
 domain:baoku.one
+domain:bb1y.com
 domain:belongme.top
 domain:betaints.com
 domain:bfr2.top
@@ -196,6 +197,7 @@ domain:hddtool.com
 domain:heiliao.com
 domain:hellotalk.com
 domain:heysida.com
+domain:heyyodj.com
 domain:hf-mirror.com
 domain:hfhs8x.info
 domain:hi3d.ai
