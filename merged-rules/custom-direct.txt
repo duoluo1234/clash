@@ -1,4 +1,4 @@
-# rules-merger, 550 entries
+# rules-merger, 553 entries
 domain:029xxj.com
 domain:0734cn.top
 domain:0759mall.com
@@ -11,6 +11,7 @@ domain:123jx.vip
 domain:16pa.top
 domain:1996999.xyz
 domain:1lg35zb.cc
+domain:207888.xyz
 domain:225284.xyz
 domain:23hh.la
 domain:360caigoubang.com
@@ -123,6 +124,7 @@ domain:docker.kejilion.pro
 domain:docker.unsee.tech
 domain:dockerpull.org
 domain:dockerpull.pw
+domain:dpfydj.com
 domain:drefine.com
 domain:dropiy.com
 domain:dtproj.top
@@ -201,6 +203,7 @@ domain:heyyodj.com
 domain:hf-mirror.com
 domain:hfhs8x.info
 domain:hi3d.ai
+domain:hjryxl.com
 domain:hkchat.app
 domain:hnxsl.top
 domain:hoaihe.store
